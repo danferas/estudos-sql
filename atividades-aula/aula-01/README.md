@@ -33,3 +33,4 @@ Tabela criada:
 `aula_01.sql` — contém os comandos utilizados durante a aula, desde a criação do banco até as operações de manipulação dos dados.
 
 ---
+Desenvolvido durante o Bootcamp de Análise de Dados — Generation Brasil © 2026
