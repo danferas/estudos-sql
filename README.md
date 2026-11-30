@@ -21,4 +21,4 @@ Os dados utilizados nas atividades são fictícios e destinados exclusivamente a
 
 ---
 
-Desenvolvido como parte do Bootcamp de Análise de Dados — Generation Brasil.
+Desenvolvido durante o Bootcamp de Análise de Dados — Generation Brasil © 2026
