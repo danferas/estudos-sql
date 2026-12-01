@@ -17,7 +17,7 @@ Reúne laboratórios, atividades práticas e desafios propostos ao longo da form
 ## Tecnologias
 
 - SQL
-- MySQL
+- MySQL Workbench
 
 ## Sobre os dados
 
