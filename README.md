@@ -1,23 +1,27 @@
-# Estudos de SQL
+# Estudos SQL
 
-Repositório dedicado aos meus estudos e atividades práticas de SQL durante a formação em Análise de Dados pela Generation Brasil.
+Repositório dedicado aos meus estudos e práticas de SQL durante a formação em Análise de Dados da Generation Brasil.
 
-Aqui estão organizados exercícios e consultas desenvolvidos ao longo da formação, registrando meu aprendizado e evolução no trabalho com bancos de dados.
+O objetivo é reunir e organizar exercícios, atividades práticas e desafios desenvolvidos ao longo da formação, registrando minha evolução e o desenvolvimento de habilidades relacionadas a bancos de dados.
 
-## Organização do repositório
+## Organização
 
-- **Atividade prática:** exercícios e consultas para praticar os conceitos de SQL.
-- **Atividades de aula:** exercícios organizados em pastas conforme os estudos.
+**`atividades-aula/`**
 
-## Tecnologias e ferramentas
+Reúne os exercícios e as consultas desenvolvidos durante as aulas, organizados em arquivos individuais.
+
+**`lab-sql/`**
+
+Reúne laboratórios, atividades práticas e desafios propostos ao longo da formação.
+
+## Tecnologias
 
 - SQL
 - MySQL
-- Banco de dados relacional
 
 ## Sobre os dados
 
-Os dados utilizados nas atividades são fictícios e destinados exclusivamente a fins educacionais e de prática.
+Os dados utilizados nas atividades podem ser fictícios ou disponibilizados para fins educacionais. Seu uso neste repositório tem como finalidade o estudo e a prática de SQL.
 
 ---
 
