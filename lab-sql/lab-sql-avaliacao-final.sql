@@ -74,3 +74,4 @@ FROM pedidos
 INNER JOIN produtos ON pedidos.id_produto = produtos.id_produto
 GROUP BY produtos.nome_produto
 ORDER BY nome_produto_minusculo;
+
