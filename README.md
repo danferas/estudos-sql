@@ -1,27 +1,55 @@
-# Estudos SQL
+# 🗄️ Estudos SQL
 
-Repositório dedicado aos meus estudos e práticas de SQL durante a formação em Análise de Dados da Generation Brasil.
+Repositório dedicado aos meus estudos e práticas em **SQL**, com foco em consultas, manipulação de dados, organização de bancos de dados e análise de informações.
 
-O objetivo é reunir e organizar exercícios, atividades práticas e desafios desenvolvidos ao longo da formação, registrando minha evolução e o desenvolvimento de habilidades relacionadas a bancos de dados.
+Aqui estão reunidas atividades desenvolvidas durante minha formação em Análise de Dados, exercícios práticos e desafios que utilizo para reforçar os conceitos aprendidos.
 
-## Organização
+## 🎯 Objetivo
 
-**`atividades-aula/`**
+Desenvolver e aprimorar meus conhecimentos em SQL, praticando a construção de consultas e trabalhando com dados para extrair informações relevantes.
 
-Reúne os exercícios e as consultas desenvolvidos durante as aulas, organizados em arquivos individuais.
+O repositório também funciona como um registro da minha evolução e como um espaço para organizar meus exercícios e experimentos.
 
-**`lab-sql/`**
+## 📂 Organização do repositório
 
-Reúne laboratórios, atividades práticas e desafios propostos ao longo da formação.
+Os arquivos estão organizados em pastas de acordo com o tipo de atividade:
 
-## Tecnologias
+### 📚 atividades-aula
+Exercícios e práticas desenvolvidos durante as aulas, envolvendo os conteúdos apresentados ao longo da formação.
 
-- SQL
-- MySQL Workbench
+### 🧪 lab-sql
+Laboratórios e desafios práticos que envolvem a aplicação dos conhecimentos de SQL na resolução de problemas e situações propostas.
 
-## Sobre os dados
+### 🤖 consultas-com-chatgpt
+Atividades de construção e refinamento de consultas SQL com apoio do ChatGPT, explorando a formulação de perguntas, elaboração de comandos e análise dos resultados.
 
-Os dados utilizados nas atividades podem ser fictícios ou disponibilizados para fins educacionais. Seu uso neste repositório tem como finalidade o estudo e a prática de SQL.
+## 🛠️ Tecnologias e ferramentas
+
+- **MySQL:** criação e gerenciamento de bancos de dados e execução de consultas SQL.
+- **Git e GitHub:** versionamento e organização dos estudos.
+- **ChatGPT:** apoio na construção, revisão e compreensão de consultas.
+
+## 📖 Conteúdos praticados
+
+Ao longo dos estudos, são explorados conceitos como:
+
+- Criação de bancos de dados e tabelas (`CREATE DATABASE`, `CREATE TABLE`).
+- Inserção e manipulação de dados (`INSERT`, `UPDATE`, `DELETE`).
+- Consultas e seleção de informações (`SELECT`, `DISTINCT`).
+- Filtragem e ordenação (`WHERE`, `ORDER BY`, `LIMIT`).
+- Funções de agregação (`COUNT`, `SUM`, `AVG`, `MIN`, `MAX`).
+- Agrupamento de dados (`GROUP BY`, `HAVING`).
+- Relacionamento entre tabelas (`JOIN`).
+- Subconsultas (Subqueries).
+- Funções e expressões para tratamento de dados.
+
+A lista representa os conteúdos abordados e poderá ser ampliada conforme o avanço dos estudos.
+
+## 📈 Aprendizado contínuo
+
+Este repositório está em constante atualização, acompanhando minha evolução nos estudos de SQL e Análise de Dados.
+
+Mais do que reunir exercícios, a proposta é registrar a prática, desenvolver o raciocínio lógico e aprimorar a capacidade de transformar dados em informações úteis.
 
 ---
 
