@@ -44,6 +44,6 @@ A atividade permitiu praticar a construção de consultas SQL a partir de pergun
 
 Os dados utilizados são fictícios e destinados exclusivamente ao estudo.
 
---
+---
 
 Desenvolvido durante o Bootcamp de Análise de Dados — Generation Brasil © 2026
